@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JAVASCRIPT TASK</title>
+  </head>
+  <body>
+    <h1 id="title">This is unchanged title</h1>
+
+    <p id="para">This paragraph is unchanged.</p>
+
+    <button onclick="changeThings()">Click Me</button>
+
+    <script>
+      function changeThings() {
+
+        // 1. Change text using getElementById
+        document.getElementById("title").innerHTML = "This is changed title.";
+
+        // 2. Select element and change its style
+        document.getElementById("title").style.color = "blue";
+
+        // 3. Change content of paragraph
+        document.getElementById("para").innerHTML = "Paragraph text changed!";
+
+        // 4. Change color and font size of text
+        document.getElementById("para").style.color = "red";
+        document.getElementById("para").style.fontSize = "25px";
+
+      }
+    </script>
+  </body>
+</html>
